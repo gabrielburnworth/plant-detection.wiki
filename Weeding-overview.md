@@ -1,5 +1,3 @@
-# Weeding overview
-
 ## **Begin:**
 * **Calibrate camera**: determine pixel location to coordinate conversion parameters
 * **Get data**: locations and sizes of known plants
