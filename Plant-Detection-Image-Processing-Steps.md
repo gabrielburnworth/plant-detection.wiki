@@ -1,5 +1,3 @@
-# Plant Detection Image Processing Steps
-
 ## Original image
 Import an image with plants and weeds on a soil background.
 ![soil_image](https://cloud.githubusercontent.com/assets/12681652/22633217/55c185ec-ebd4-11e6-990e-5b57924aad75.jpg)
