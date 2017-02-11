@@ -6,6 +6,7 @@ _These example images were created with rotation to simulate a rotated camera. B
 * We always know the coordinate location of the camera, since it is CNC-controlled.
 * The image center is directly below the camera.
 * The camera is the same distance away from the calibration objects and the objects to detect.
+* The pixels in the image the camera takes are square.
 
 ## Step 1: Take calibration image of known objects
 ### With the (imaginary) camera at the same height from the subjects, we take a photo of two calibration dots of known spacing:
