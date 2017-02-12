@@ -26,3 +26,4 @@ If coordinate conversion is performed, convert locations of plants to coordinate
 ![marked](https://cloud.githubusercontent.com/assets/12681652/22633191/3696aa58-ebd4-11e6-8a3a-cc000ef0df6f.jpg)  
 _(Background shown is the original unprocessed image.)_
 
+For details on the calibration required for coordinate conversion, see [Camera Coordinate Calibration Overview](camera-coordinate-calibration-overview).
