@@ -13,7 +13,9 @@ _These example images were created with rotation to simulate a rotated camera. B
 ![2](https://cloud.githubusercontent.com/assets/12681652/22851822/6503a8ac-efe2-11e6-9791-1609c5e6fbe1.jpg)  
 _These example images were created with rotation to simulate a rotated camera. Background grid shown for reference._
 
-### We know that these objects are 1000 units apart, that they are square with our desired coordinate system, and that the camera is at coordinate 800, 500.
+### We know that these objects are 1000 units apart and that they are square with our desired coordinate system.
+
+_Note: Camera coordinates are not needed for calibration. Calibration does require the orientation of the coordination objects to be known: that they are along the x-axis and that the origin is in the lower left._
 
 ## Step 2: Run calibration
 ![3](https://cloud.githubusercontent.com/assets/12681652/22851824/6bf1b780-efe2-11e6-8729-cbafb4a41a03.jpg)
@@ -23,7 +25,7 @@ _These example images were created with rotation to simulate a rotated camera. B
 ## Step 3: Determine locations and sizes of "plants" in original image:
 ![4](https://cloud.githubusercontent.com/assets/12681652/22851821/61bf4c32-efe2-11e6-9577-dbf8630fd40a.jpg)
 
-### Using the calibration parameters determined in step 2, and the known location of the camera in this image, we find the locations and sizes of the "plants":
+### Using the calibration parameters determined in step 2, and the known location of the camera in this image (800, 500), we find the locations and sizes of the "plants":
 
 |  X (calculated) |  Y (calculated)  | dia. (calculated) |  X (actual) |  Y (actual)  | dia. (actual) |
 |:---:|:---:|:--------:|:---:|:---:|:--------:|
