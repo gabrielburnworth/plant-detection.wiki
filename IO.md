@@ -118,6 +118,9 @@ Calibration data (input and output):
 
 ### Files
 
+`plant-detection_inputs.json` - Input Parameters _see above_
+`plant-detection_plants.json` - Plants (input and output) _see above_
+
 ### Farmware
 
 If run as a farmware (`app=True`):
