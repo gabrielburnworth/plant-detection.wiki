@@ -49,7 +49,7 @@ __Required input parameters:__
 
 ### Text
 
-_Verbose_:
+_Verbose_ (`verbose=True`):
 ```
 Processing Parameters:
 -------------------------
@@ -112,7 +112,7 @@ parameters input: {'morph': 6, 'H': [30, 90], 'blur': 15, 'S': [20, 255], 'itera
 coordinates input: [600, 400]
 ```
 
-_Print all JSON_:
+_Print all JSON_ (`print_all_json=True`):
 
 Input Parameters:
 ```
@@ -127,7 +127,7 @@ Calibration data (input and output):
 {'calibration_iters': 3, 'H': [160, 20], 'total_rotation_angle': 0.0, 'center_pixel_location': [465, 290], 'S': [100, 255], 'V': [100, 255], 'calibration_circle_separation': 1000, 'morph': 15, 'coord_scale': 1.7182, 'camera_offset_coordinates': [200, 100], 'image_bot_origin_location': [0, 1], 'blur': 5, 'calibration_circles_xaxis': True}
 ```
 
-### Files
+### Files (`from_file=True`)
 
 `plant-detection_inputs.json` - Input Parameters _see above_
 
@@ -151,19 +151,19 @@ Environment variables will be saved with input parameters and calibration data.
 
 ### Options
 
-__Circle Plants__
+__Circle Plants__ (`circle_plants=True`)
 
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239012/a0d4d1e0-f919-11e6-8122-de388a1b2de3.jpg)
 
-__Draw Contours__
+__Draw Contours__ (`draw_contours=True`)
 
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239040/bc75364c-f919-11e6-88e8-eb284ca50b11.jpg)
 
-__Clump Buster__
+__Clump Buster__ (`clump_buster=True`)
 
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23238976/7e879f50-f919-11e6-9046-1c9cdfcdb0bd.jpg)
 
-__Grey Out Background__
+__Grey Out Background__ (`grey_out=True`)
 
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239089/023add76-f91a-11e6-991a-8c14c065e4d9.jpg)
 ![real_soil_image_3_marked](https://cloud.githubusercontent.com/assets/12681652/23238726/35c0a4ca-f918-11e6-9b7c-8f0dc6b71b29.jpg)
