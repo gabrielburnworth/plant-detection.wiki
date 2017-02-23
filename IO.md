@@ -4,10 +4,12 @@
 
 ### File
 Pass in an image as the first argument when running `Plant_Detection.py` or `Plant_Detection_GUI.py` or use the default test iamge `soil_image.jpg`.
+![soil_image](https://cloud.githubusercontent.com/assets/12681652/23238722/2eae2d60-f918-11e6-8686-572406923b90.jpg)
 
 Call `Plant_Detection()` with the `image` and/or `calibration_img` keyword argument as an image filename or an OpenCV/Numpy image object.
 
 _Testing Tip:_ Try using the test images in the `PD` directory.
+![p2c_test_color](https://cloud.githubusercontent.com/assets/12681652/23238730/3efc8356-f918-11e6-974d-11bcb958ba8f.jpg)
 
 ### Camera
 Call `Plant_Detection()` without providing the `image` and/or `calibration_img` keyword arguments and a photo will be taken by an attached USB camera and processed.
@@ -119,6 +121,7 @@ Calibration data (input and output):
 ### Files
 
 `plant-detection_inputs.json` - Input Parameters _see above_
+
 `plant-detection_plants.json` - Plants (input and output) _see above_
 
 ### Farmware
@@ -139,6 +142,7 @@ Environment variables will be saved with input parameters and calibration data.
 
 __Clump Buster__
 
+
 __Grey Out Background__
 
 __Draw Contours__
@@ -149,7 +153,43 @@ __Circle Plants__
 
 __Result__
 
+_Without calibration:_
+
+![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23238840/c85f2892-f918-11e6-98b4-fb7ff12397c7.jpg)
+
+_With calibration:_
+
+![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23238719/2c8acc0a-f918-11e6-9a1d-0fad7cbe514c.jpg)
+
 __Debug__
+
+_Blurred_
+
+![soil_image_blurred](https://cloud.githubusercontent.com/assets/12681652/23238746/5c09f37a-f918-11e6-9d1e-6b3b75ca379c.jpg)
+
+_Masked (using HSV range)_
+
+![soil_image_masked](https://cloud.githubusercontent.com/assets/12681652/23238748/5c227c88-f918-11e6-943f-cca19bb9c467.jpg)
+
+_Masked (showing original image)_
+
+![soil_image_masked2](https://cloud.githubusercontent.com/assets/12681652/23238752/5c240fee-f918-11e6-86ff-1dff5b727864.jpg)
+
+_Morphed (using `morph` and `iterations`)_
+
+![soil_image_morphed](https://cloud.githubusercontent.com/assets/12681652/23238751/5c23e73a-f918-11e6-880c-37c775381c47.jpg)
+
+_Morphed (showing original image)_
+
+![soil_image_morphed2](https://cloud.githubusercontent.com/assets/12681652/23238750/5c23d510-f918-11e6-9d03-7de4f482bc86.jpg)
+
+_Contours (plant boundaries)_
+
+![soil_image_contours](https://cloud.githubusercontent.com/assets/12681652/23238747/5c18d3ae-f918-11e6-86a7-fc0a9a9cb54d.jpg)
+
+_Contours (with original image)_
+
+![soil_image_coordinates_found](https://cloud.githubusercontent.com/assets/12681652/23238749/5c238de4-f918-11e6-8286-8d68e39de8ac.jpg)
 
 
 
