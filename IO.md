@@ -36,6 +36,13 @@ __Other input parameters:__
 
 ### Plant Detection
 
+__Required input parameters:__
+* Blur (odd integer) example: 5
+* Morph (kernel size) example: 15
+* Hue range [(0 - 179), (0 - 179)] example: [30, 90] is green
+* Saturation range [(0 - 255), (0 - 255)] example: [50, 255]
+* Value range [(0 - 255), (0 - 255)] example: [50, 255]
+
 # Output
 
 ## Data
