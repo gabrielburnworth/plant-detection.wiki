@@ -126,6 +126,8 @@ Calibration data (input and output):
 
 `plant-detection_plants.json` - Plants (input and output) _see above_
 
+`plant-detection_p2c_calibration_parameters.json` - Calibration data (input and output) _see above_
+
 ### Farmware
 
 If run as a farmware (`app=True`):
