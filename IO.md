@@ -180,11 +180,11 @@ _Without calibration:_
 
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23238840/c85f2892-f918-11e6-98b4-fb7ff12397c7.jpg)
 
-_With calibration:_
+_With calibration:_ (`coordinates=True`)
 
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23238719/2c8acc0a-f918-11e6-9a1d-0fad7cbe514c.jpg)
 
-__Debug__
+__Debug__ (`debug=True`)
 
 _Blurred_
 
