@@ -161,6 +161,10 @@ __Grey Out Background__
 ![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239089/023add76-f91a-11e6-991a-8c14c065e4d9.jpg)
 ![real_soil_image_3_marked](https://cloud.githubusercontent.com/assets/12681652/23238726/35c0a4ca-f918-11e6-9b7c-8f0dc6b71b29.jpg)
 
+__Grid (included if detected plant coordinates are requested and calibration data has been provided)__
+
+![real_soil_image_3_marked](https://cloud.githubusercontent.com/assets/12681652/23241455/f6bc41f2-f927-11e6-90cf-39346b28f392.jpg)
+
 ### Images
 
 __Result__
