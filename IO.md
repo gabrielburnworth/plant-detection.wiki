@@ -3,13 +3,15 @@
 ## Image
 
 ### File
-Pass in an image as the first argument when running `Plant_Detection.py` or `Plant_Detection_GUI.py` or use the default test iamge `soil_image.jpg`.
-![soil_image](https://cloud.githubusercontent.com/assets/12681652/23238722/2eae2d60-f918-11e6-8686-572406923b90.jpg)
+Pass in an image as the first argument when running `Plant_Detection.py` or `Plant_Detection_GUI.py` or use the default test image `soil_image.jpg`.
+
+<img src="https://cloud.githubusercontent.com/assets/12681652/23238722/2eae2d60-f918-11e6-8686-572406923b90.jpg" width="25%">
 
 Call `Plant_Detection()` with the `image` and/or `calibration_img` keyword argument as an image filename or an OpenCV/Numpy image object.
 
 _Testing Tip:_ Try using the test images in the `PD` directory.
-![p2c_test_color](https://cloud.githubusercontent.com/assets/12681652/23238730/3efc8356-f918-11e6-974d-11bcb958ba8f.jpg)
+
+<img src="https://cloud.githubusercontent.com/assets/12681652/23238730/3efc8356-f918-11e6-974d-11bcb958ba8f.jpg" width="25%">
 
 ### Camera
 Call `Plant_Detection()` without providing the `image` and/or `calibration_img` keyword arguments and a photo will be taken by an attached USB camera and processed.
@@ -140,14 +142,22 @@ Environment variables will be saved with input parameters and calibration data.
 
 ### Options
 
-__Clump Buster__
+__Circle Plants__
 
-
-__Grey Out Background__
+![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239012/a0d4d1e0-f919-11e6-8122-de388a1b2de3.jpg)
 
 __Draw Contours__
 
-__Circle Plants__
+![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239040/bc75364c-f919-11e6-88e8-eb284ca50b11.jpg)
+
+__Clump Buster__
+
+![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23238976/7e879f50-f919-11e6-9046-1c9cdfcdb0bd.jpg)
+
+__Grey Out Background__
+
+![soil_image_marked](https://cloud.githubusercontent.com/assets/12681652/23239089/023add76-f91a-11e6-991a-8c14c065e4d9.jpg)
+![real_soil_image_3_marked](https://cloud.githubusercontent.com/assets/12681652/23238726/35c0a4ca-f918-11e6-9b7c-8f0dc6b71b29.jpg)
 
 ### Images
 
@@ -192,4 +202,6 @@ _Contours (with original image)_
 ![soil_image_coordinates_found](https://cloud.githubusercontent.com/assets/12681652/23238749/5c238de4-f918-11e6-8286-8d68e39de8ac.jpg)
 
 
+__Array Input Results (Morphed with original image)__
 
+![soil_image_morphed2](https://cloud.githubusercontent.com/assets/12681652/23239194/a241d194-f91a-11e6-805a-8b35bc8be53d.jpg)
