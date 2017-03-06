@@ -3,7 +3,7 @@
 ## Image
 
 ### File
-Pass in an image as the first argument when running `Plant_Detection.py` or `Plant_Detection_GUI.py` or use the default test image `soil_image.jpg`.
+Pass in an image as the first argument when running `Plant_Detection.py` or `Plant_Detection.py --GUI` or use the default test image `soil_image.jpg`.
 
 <img src="https://cloud.githubusercontent.com/assets/12681652/23238722/2eae2d60-f918-11e6-8686-572406923b90.jpg" width="25%">
 
