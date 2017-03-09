@@ -3,18 +3,18 @@
 ## Image
 
 ### File
-Pass in an image as the first argument when running `Plant_Detection.py` or `Plant_Detection.py --GUI` or use the default test image `soil_image.jpg`.
+Pass in an image as the first argument when running `PlantDetection.py` or `PlantDetection.py --GUI` or use the default test image `soil_image.jpg`.
 
 <img src="https://cloud.githubusercontent.com/assets/12681652/23238722/2eae2d60-f918-11e6-8686-572406923b90.jpg" width="25%">
 
-Call `Plant_Detection()` with the `image` and/or `calibration_img` keyword argument as an image filename or an OpenCV/Numpy image object.
+Call `PlantDetection()` with the `image` and/or `calibration_img` keyword argument as an image filename or an OpenCV/Numpy image object.
 
 _Testing Tip:_ Try using the test images in the `PD` directory.
 
 <img src="https://cloud.githubusercontent.com/assets/12681652/23238730/3efc8356-f918-11e6-974d-11bcb958ba8f.jpg" width="25%">
 
 ### Camera
-Call `Plant_Detection()` without providing the `image` and/or `calibration_img` keyword arguments and a photo will be taken by an attached USB camera and processed.
+Call `PlantDetection()` without providing the `image` and/or `calibration_img` keyword arguments and a photo will be taken by an attached USB camera and processed.
 
 ## Parameters
 
